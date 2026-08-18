@@ -1,0 +1,112 @@
+Cohort Analysis
+
+                         The TTEST Procedure                          
+                         Variable:  age_begdx                         
+
+race_bg            N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1                  6   79.6667    7.6070    3.1056   69.0000   90.0000
+2                  5   79.6000    6.5038    2.9086   71.0000   88.0000
+Diff (1-2)              0.0667                                        
+
+race_bg     Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 71.6836   79.6667        87.6497            4.7484    7.6070           18.6571
+2                 71.5244   79.6000        87.6756            3.8967    6.5038           18.6892
+Diff (1-2)        -9.7107    0.0667         9.8441            4.9096    7.1378           13.0308
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             9      0.02    0.9880
+Satterthwaite  Unequal         9.0      0.02    0.9878
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.37    0.7839
+
+Cohort Analysis
+
+                         The TTEST Procedure                          
+                         Variable:  age_begdx                         
+
+race_bg            N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1                  6   79.6667    7.6070    3.1056   69.0000   90.0000
+4                  4   82.2500    7.8899    3.9449   73.0000   91.0000
+Diff (1-2)             -2.5833                                        
+
+race_bg     Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 71.6836   79.6667        87.6497            4.7484    7.6070           18.6571
+4                 69.6955   82.2500        94.8045            4.4695    7.8899           29.4177
+Diff (1-2)       -14.0662   -2.5833         8.8996            5.2107    7.7143           14.7788
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             8     -0.52    0.6180
+Satterthwaite  Unequal         6.4     -0.51    0.6242
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.08    0.8770
+
+Cohort Analysis
+
+                         The TTEST Procedure                          
+                         Variable:  age_begdx                         
+
+race_bg            N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1                  6   79.6667    7.6070    3.1056   69.0000   90.0000
+5                  4   79.5000    9.1104    4.5552   68.0000   89.0000
+Diff (1-2)              0.1667                                        
+
+race_bg     Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 71.6836   79.6667        87.6497            4.7484    7.6070           18.6571
+5                 65.0033   79.5000        93.9967            5.1610    9.1104           33.9687
+Diff (1-2)       -12.0439    0.1667        12.3772            5.5409    8.2031           15.7154
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             8      0.03    0.9757
+Satterthwaite  Unequal         5.7      0.03    0.9769
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.43    0.6745
+
+Cohort Analysis
+
+                         The TTEST Procedure                          
+                         Variable:  age_begdx                         
+
+race_bg            N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+1                  6   79.6667    7.6070    3.1056   69.0000   90.0000
+6                  3   81.0000    6.0000    3.4641   75.0000   87.0000
+Diff (1-2)             -1.3333                                        
+
+race_bg     Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+1                 71.6836   79.6667        87.6497            4.7484    7.6070           18.6571
+6                 66.0952   81.0000        95.9048            3.1239    6.0000           37.7084
+Diff (1-2)       -13.3464   -1.3333        10.6797            4.7503    7.1846           14.6227
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal             7     -0.26    0.8005
+Satterthwaite  Unequal         5.2     -0.29    0.7856
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.61    0.8525
+

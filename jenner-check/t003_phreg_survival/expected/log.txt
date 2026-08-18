@@ -1,0 +1,57 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MORT assigned path=/tmp/work/r_7c22d5845bba4aec866051548891e6b6/work/f3ad7c84-8d79-4acf-b556-8efe7835f09f.
+NOTE: DATA mort.cohort01_geo_allrace
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote mort.cohort01_geo_allrace (22 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Cohort Analysis.
+NOTE: Option COMPRESS changed to YES.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 200.
+NOTE: Option ERRORS changed to 5.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARLENCHK changed to WARN.
+NOTE: Option DKRICOND changed to ERROR.
+NOTE: Option DKROCOND changed to ERROR.
+NOTE: Option MSGLEVEL changed to I.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: Option OBS changed to MAX.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT mortalitycat defined (3 ranges).
+NOTE: FORMAT dxcat defined (3 ranges).
+NOTE: FORMAT raceft defined (8 ranges).
+NOTE: FORMAT $sexft defined (2 ranges).
+NOTE: FORMAT agegroup defined (4 ranges).
+NOTE: DATA cohort01_ccisq
+
+
+NOTE: Read 22 rows from mort.cohort01_geo_allrace.
+NOTE: Wrote cohort01_ccisq (22 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA covs
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote covs (7 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS OUTPUT: PARAMETERESTIMATES -> byrace_ccisq
+NOTE: PROC PHREG data=cohort01_ccisq
+
+NOTE: PROC PHREG output written to: ./ods_output/phreg_basic.svg
+NOTE: PROC PHREG using Python wrapper
+NOTE: PROC PHREG BASELINE output written to survival_ccisq
+NOTE: ODS OUTPUT: ParameterEstimates written to byrace_ccisq
+NOTE: PROC PRINT data=byrace_ccisq
+
+NOTE: PROC PRINT completed: 18 observations printed, 6 variables

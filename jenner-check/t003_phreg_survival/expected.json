@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T07:02:00Z",
+  "_captured_run_id": "r_7c22d5845bba4aec866051548891e6b6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA mort.cohort01_geo_allrace",
+    "NOTE: Wrote mort.cohort01_geo_allrace (22 rows, 14 columns).",
+    "NOTE: PROC PHREG data=cohort01_ccisq",
+    "NOTE: PROC PHREG BASELINE output written to survival_ccisq",
+    "NOTE: PROC PRINT completed: 18 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

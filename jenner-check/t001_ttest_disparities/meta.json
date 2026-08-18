@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ttest_disparities",
+  "source_file": "analysis/RR_ttest.sas",
+  "source_blob_sha": "f844fb06fe2ea6bd901369d3b3c0e50ad467c595",
+  "source_commit": "0f66976f974608203ff8c60431b5d680f3738baf",
+  "notes": "The %ttest macro runs PROC TTEST comparing a covariate across race_bg pairs (1 vs 2/4/5/6) on mort.cohort01_geo_allrace. Real dataset is restricted Medicare claims-derived cohort data; replaced with a 22-row synthetic dataset built in autoexec.sas matching the same 14-column shape (race_bg kept as the repo's own coded values). Covariate call list trimmed from 13 to 1 (age_begdx) to fit the hosted anonymous-tier 30s execution budget -- macro body and logic unchanged. Fixed one bug during self-check: an internal semicolon inside a *-style adaptation comment prematurely terminated the comment (standard SAS semantics), spilling prose into live code; rewrote as a proper /* */ block comment."
+}

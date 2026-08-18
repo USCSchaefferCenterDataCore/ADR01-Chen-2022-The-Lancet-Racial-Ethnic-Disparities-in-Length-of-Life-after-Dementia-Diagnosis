@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_phreg_survival",
+  "source_file": "analysis/mort_cohort01_models_ccisq.sas",
+  "source_blob_sha": "4e39137684dccb61442b7dfc6612dcfa85612194",
+  "source_commit": "0f66976f974608203ff8c60431b5d680f3738baf",
+  "notes": "First (unstratified, race-adjusted) PROC PHREG Cox model from the source script, including its CLASS statement, MODEL statement, and BASELINE covariate-survival step, run unchanged. Real dataset (mort.cohort01_geo_allrace) is restricted Medicare claims-derived cohort data; replaced with a 22-row synthetic dataset in autoexec.sas with a fabricated mortality/censor survival outcome. race_bg kept numeric (0-6) matching the source script's own covs datalines convention (also required changing the source's `format race_bg $raceft.` to a numeric `raceft.` format, since $raceft is a character format applied to what is a numeric race_bg in this script -- a pre-existing type mismatch in the source that only surfaces because covs' race_bg is unquoted/numeric here, unlike the character race_bg in RR_ttest.sas). Two later by-race/by-sex stratified PHREG blocks in the source were left out only to fit the hosted anonymous-tier execution budget; the model that is shipped is untouched other than that. Model converges and returns real hazard ratios per race_bg level plus model fit statistics."
+}
