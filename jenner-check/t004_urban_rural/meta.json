@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_urban_rural",
+  "source_file": "build_control_variables/urban_rural_measures.sas",
+  "source_blob_sha": "34f1193d01f8c9e6dd3f9c2cf39172f5b20b7fa7",
+  "source_commit": "0f66976f974608203ff8c60431b5d680f3738baf",
+  "notes": "Merges two Area Resource File (public HRSA reference data) extracts by FIPS state/county, checks uniqueness, computes a match flag between the 2003 and 2013 Urban/Rural Continuum codes, then builds a per-year array (2008-2015) carrying the appropriate code forward. Source script's %include of a private setup.inc and its arf/out libnames pointing at team-private directories are replaced with two small synthetic ARF-shaped datasets in autoexec.sas (10 fabricated FIPS state/county rows each) and output redirected to WORK. All sort/merge/freq/array logic unchanged from source. Scrubbed 3 'Unlicensed mode - input limited to 100 observations' banner lines from the captured log before pinning."
+}

@@ -1,0 +1,116 @@
+Cohort Analysis
+
+          The PHREG Procedure          
+           Model Information           
+
+Data Set            WORK.COHORT01_CCISQ
+Dependent Variable  mortality          
+Censoring Variable  censor             
+Censoring Value(s)  1                  
+Ties Handling       BRESLOW            
+
+Number of Observations Read        22
+Number of Observations Used        22
+
+                            Class Level Information                            
+
+                                          Design Variables
+Class      Value                                                               
+---------  --------  --------  --------  --------  --------  --------  --------
+race_bg    0                1         0         0         0         0         0
+           1                0         1         0         0         0         0
+           2                0         0         1         0         0         0
+           3                0         0         0         1         0         0
+           4                0         0         0         0         1         0
+           5                0         0         0         0         0         1
+           6                0         0         0         0         0         0
+sex        1                1                                                  
+           2                0                                                  
+cc_hyp     0                1                                                  
+           1                0                                                  
+cc_hyperl  0                1                                                  
+           1                0                                                  
+cc_ami     0                1                                                  
+           1                0                                                  
+cc_atf     0                1                                                  
+           1                0                                                  
+cc_str     0                1                                                  
+           1                0                                                  
+cc_diab    0                1                                                  
+           1                0                                                  
+dual       0                1                                                  
+           1                0                                                  
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      22         9        13             59.09
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               51.838           42.307
+AIC                    51.838           78.307
+SBC                    51.838           81.857
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      9.5313        18      0.9461
+Wald                  0.8068        18      1.0000
+Score                48.7256        18      0.0001
+
+                            Analysis of Maximum Likelihood Estimates                            
+
+Parameter                     DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio
+------------  --------  --------  --------  --------------  ----------  ----------  ------------
+race_bg       0                1  -0.14633         1.71121      0.0073      0.9319         0.864
+race_bg       1                1   0.15680         2.06188      0.0058      0.9394         1.170
+race_bg       2                1   0.35852         2.04672      0.0307      0.8609         1.431
+race_bg       3                1  -0.20317         2.60627      0.0061      0.9379         0.816
+race_bg       4                1   0.20969         2.39719      0.0077      0.9303         1.233
+race_bg       5                1   0.16101         2.25815      0.0051      0.9432         1.175
+age_begdx                      1  -0.77804         4.39933      0.0313      0.8596         0.459
+age_begdx_sq                   1   0.00527         0.02925      0.0324      0.8571         1.005
+sex           1                1  -0.37875         1.20705      0.0985      0.7537         0.685
+cc_hyp        0                1  -0.17884         1.59113      0.0126      0.9105         0.836
+cc_hyperl     0                1  -0.31017         1.95976      0.0250      0.8742         0.733
+cc_ami        0                1   0.45698         4.48024      0.0104      0.9188         1.579
+cc_atf        0                1   0.28777         1.75803      0.0268      0.8700         1.333
+cc_str        0                1   0.38176         3.46447      0.0121      0.9123         1.465
+cc_diab       0                1  -0.67267         2.87139      0.0549      0.8148         0.510
+dual          0                1  -0.17257         1.90714      0.0082      0.9279         0.841
+charlson                       1  -0.75282         2.90482      0.0672      0.7955         0.471
+charlsonsq                     1   0.19881         0.78187      0.0647      0.7993         1.220
+
+Cohort Analysis
+
+
+   PARAMETER  CLASSVAL0       ESTIMATE        STDERR     PROBCHISQ   HAZARDRATIO
+------------  ---------  -------------  ------------  ------------  ------------
+race_bg       0          -0.1463341741  1.7112084961  0.9318518874  0.8638689723
+race_bg       1           0.1568029472  2.0618800595  0.9393804887  1.1697650857
+race_bg       2             0.35852493  2.0467167899  0.8609454614  1.4312167119
+race_bg       3          -0.2031655003  2.6062712062  0.9378657935  0.8161431583
+race_bg       4           0.2096870875   2.397190013  0.9302963134  1.2332920871
+race_bg       5           0.1610063999   2.258154836  0.9431590093  1.1746924867
+AGE_BEGDX                 -0.778036635   4.399325818  0.8596233811  0.4593069137
+AGE_BEGDX_SQ              0.0052689125  0.0292520269  0.8570573582  1.0052828176
+sex           1          -0.3787505251  1.2070469393  0.7536860359  0.6847164109
+cc_hyp        0          -0.1788359452  1.5911324555  0.9105099143  0.8362430779
+cc_hyperl     0          -0.3101684398  1.9597552221  0.8742448586   0.733323425
+cc_ami        0           0.4569838568   4.480238953  0.9187567666   1.579303389
+cc_atf        0           0.2877666686  1.7580283637  0.8699774267  1.3334461329
+cc_str        0           0.3817608066  3.4644691183  0.9122561852  1.4648616579
+cc_diab       0          -0.6726675832  2.8713869222  0.8147786812  0.5103453716
+dual          0          -0.1725714739  1.9071407497   0.927900212  0.8414981415
+CHARLSON                 -0.7528154153  2.9048205539  0.7955112291  0.4710385151
+CHARLSONSQ                0.1988144993  0.7818683087  0.7992782364  1.2199556422
+

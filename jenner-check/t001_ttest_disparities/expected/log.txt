@@ -1,0 +1,61 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library MORT assigned path=/tmp/work/r_054bcbce1d2c4758ad4ff255235abf40/work/1af71122-1a44-4d63-9e67-67b9b68c77fe.
+NOTE: DATA mort.cohort01_geo_allrace
+
+NOTE: Processing inline DATALINES (22 lines)
+
+NOTE: Read 22 rows from DATALINES.
+NOTE: Wrote mort.cohort01_geo_allrace (22 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Cohort Analysis.
+NOTE: Option COMPRESS changed to YES.
+NOTE: Option LS changed to 150.
+NOTE: Option PS changed to 200.
+NOTE: Option ERRORS changed to 5.
+NOTE: Option MERGENOBY changed to WARN.
+NOTE: Option VARLENCHK changed to WARN.
+NOTE: Option DKRICOND changed to ERROR.
+NOTE: Option DKROCOND changed to ERROR.
+NOTE: Option MSGLEVEL changed to I.
+MPRINT(TTEST):   proc ttest data=mort.cohort01_geo_allrace;
+MPRINT(TTEST):   where race_bg in("1","2");
+MPRINT(TTEST):   class race_bg;
+MPRINT(TTEST):   var age_begdx;
+MPRINT(TTEST):   run;
+MPRINT(TTEST):   proc ttest data=mort.cohort01_geo_allrace;
+MPRINT(TTEST):   where race_bg in("1","4");
+MPRINT(TTEST):   class race_bg;
+MPRINT(TTEST):   var age_begdx;
+MPRINT(TTEST):   run;
+MPRINT(TTEST):   proc ttest data=mort.cohort01_geo_allrace;
+MPRINT(TTEST):   where race_bg in("1","5");
+MPRINT(TTEST):   class race_bg;
+MPRINT(TTEST):   var age_begdx;
+MPRINT(TTEST):   run;
+MPRINT(TTEST):   proc ttest data=mort.cohort01_geo_allrace;
+MPRINT(TTEST):   where race_bg in("1","6");
+MPRINT(TTEST):   class race_bg;
+MPRINT(TTEST):   var age_begdx;
+MPRINT(TTEST):   run;
+NOTE: PROC TTEST data=mort.cohort01_geo_allrace
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC TTEST data=mort.cohort01_geo_allrace
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC TTEST data=mort.cohort01_geo_allrace
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC TTEST data=mort.cohort01_geo_allrace
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

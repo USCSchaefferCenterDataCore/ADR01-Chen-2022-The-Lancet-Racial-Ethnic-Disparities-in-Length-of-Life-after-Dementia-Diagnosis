@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T06:55:00Z",
+  "_captured_run_id": "r_054bcbce1d2c4758ad4ff255235abf40",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA mort.cohort01_geo_allrace",
+    "NOTE: Wrote mort.cohort01_geo_allrace (22 rows, 14 columns).",
+    "NOTE: PROC TTEST data=mort.cohort01_geo_allrace",
+    "NOTE: PROC TTEST statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
